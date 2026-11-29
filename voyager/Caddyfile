@@ -113,3 +113,12 @@ stream.chsmc.tools {
 	}
 	import cloudflare
 }
+
+# Magpie: lookbook of software aesthetics (the magpie repo). Tailnet only: the library holds archived fonts,
+# page snapshots and screenshots of private apps.
+magpie.chsmc.tools {
+	@outside not remote_ip 100.64.0.0/10 fd7a:115c:a1e0::/48
+	respond @outside 403
+	reverse_proxy http://127.0.0.1:5005
+	import cloudflare
+}

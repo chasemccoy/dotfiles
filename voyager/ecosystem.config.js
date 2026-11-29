@@ -136,6 +136,21 @@ module.exports = {
       env: {
         PORT: '4860',
       },
+    },
+    {
+      // Magpie: the lookbook of software aesthetics (magpie repo, README there). Authored on voyager, so there is
+      // no pull step: pages render from library/ on each request, and only changes under src/ need a restart.
+      // Captures and verification run from the CLI (bin/magpie), not from this process.
+      name: 'magpie',
+      cwd: '/Users/voyager/Repositories/magpie',
+      script: 'pnpm start',
+      interpreter: 'none',
+      exp_backoff_restart_delay: 2000,
+      env: {
+        // node 24 first (Homebrew's is 25): type stripping.
+        PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
+        PORT: '5005',
+      },
     }
   ],
 }
