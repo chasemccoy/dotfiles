@@ -123,7 +123,7 @@ magpie.chsmc.tools {
 	import cloudflare
 }
 
-# The page at the root (the chsmc-tools repo): a way into everything here. Tailnet only: it shows Claude Code
+# The page at the root (the bridge repo): a way into everything here. Tailnet only: it shows Claude Code
 # transcripts and the files on Warp Core.
 chsmc.tools {
 	@outside not remote_ip 100.64.0.0/10 fd7a:115c:a1e0::/48

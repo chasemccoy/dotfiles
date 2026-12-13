@@ -153,10 +153,10 @@ module.exports = {
       },
     },
     {
-      // The page at chsmc.tools (chsmc-tools repo, README there). Authored on voyager, so there is no pull step: styles
+      // The page at chsmc.tools (bridge repo, README there). Authored on voyager, so there is no pull step: styles
       // and public/ show on the next page load, and other changes under src/ need a restart.
-      name: 'chsmc-tools',
-      cwd: '/Users/voyager/Repositories/chsmc-tools',
+      name: 'bridge',
+      cwd: '/Users/voyager/Repositories/bridge',
       script: 'pnpm start',
       interpreter: 'none',
       exp_backoff_restart_delay: 2000,
