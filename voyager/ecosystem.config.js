@@ -151,6 +151,20 @@ module.exports = {
         PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
         PORT: '5005',
       },
+    },
+    {
+      // The page at chsmc.tools (chsmc-tools repo, README there). Authored on voyager, so there is no pull step: styles
+      // and public/ show on the next page load, and other changes under src/ need a restart.
+      name: 'chsmc-tools',
+      cwd: '/Users/voyager/Repositories/chsmc-tools',
+      script: 'pnpm start',
+      interpreter: 'none',
+      exp_backoff_restart_delay: 2000,
+      env: {
+        // node 24 first (Homebrew's is 25). It also runs git and gh, to see what there is to pull.
+        PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
+        PORT: '5006',
+      },
     }
   ],
 }
