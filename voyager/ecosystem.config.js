@@ -141,7 +141,7 @@ module.exports = {
     },
     {
       // Magpie: the lookbook of software aesthetics (magpie repo, README there). Authored on voyager, so there is
-      // no pull step: pages render from library/ on each request, and only changes under src/ need a restart.
+      // no pull step: pages render from ~/Data/magpie/library on each request, and only changes under src/ need a restart.
       // Captures and verification run from the CLI (bin/magpie), not from this process.
       name: 'magpie',
       cwd: '/Users/voyager/Repositories/magpie',
