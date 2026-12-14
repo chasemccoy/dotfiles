@@ -69,6 +69,7 @@ module.exports = {
     {
       // familiar, Chase's agent, serving the familiar apps (docs/VOYAGER.md in the familiar repo).
       // No secrets here: the API key is in the familiar repo's .env, the apps' token in ~/.familiar/token.
+      // Its database is ~/Data/familiar/familiar.sqlite, linked from ~/.familiar.
       name: 'familiar',
       cwd: '/Users/voyager/Repositories/familiar',
       script: '/Users/voyager/Repositories/familiar/bin/familiar',
@@ -87,7 +88,7 @@ module.exports = {
     },
     {
       // Faulkner's per-post chat with Claude (faulkner/Server, PROTOCOL.md there). No secrets here: the API key
-      // is in Server/.env (mode 600). Its data is ~/.faulkner-chat (chat.db and the Agent SDK's sessions). Claude reads
+      // is in Server/.env (mode 600). Its data is ~/Data/faulkner-chat (chat.db and the Agent SDK's sessions). Claude reads
       // ~/.claude/CLAUDE.md and ~/.claude/skills, i.e. ~/Repositories/scripts: pull that for current skills.
       name: 'faulkner-chat',
       cwd: '/Users/voyager/Repositories/faulkner/Server',
@@ -101,6 +102,7 @@ module.exports = {
         PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
         PNPM_HOME: '/Users/voyager/Library/pnpm',
         FAULKNER_CHAT_PORT: '4850',
+        FAULKNER_CHAT_HOME: '/Users/voyager/Data/faulkner-chat',
         AMBER_ARCHIVE_DIR: '/Users/voyager/Data/amber-archives',
       },
     },
