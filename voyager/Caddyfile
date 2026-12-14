@@ -43,7 +43,10 @@ trailmix-api.chsmc.tools {
 }
 
 concierge.chsmc.tools {
-	reverse_proxy http://localhost:8100
+	# Tailnet only: it runs Claude Code, and has no login.
+	@outside not remote_ip 100.64.0.0/10 fd7a:115c:a1e0::/48
+	respond @outside 403
+	reverse_proxy http://127.0.0.1:8100
 	import cloudflare
 }
 
