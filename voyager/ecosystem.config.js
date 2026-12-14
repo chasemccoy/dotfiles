@@ -104,7 +104,7 @@ module.exports = {
     },
     {
       // Faulkner's web app (faulkner/apps/web, SvelteKit under vite dev, as it's meant to run: its CSRF hook in
-      // hooks.server.ts is load-bearing). It edits its own clone of the blog, ~/faulkner-blog (not ~/Repositories/www,
+      // hooks.server.ts is load-bearing). It edits its own clone of the blog, ~/Data/faulkner-blog (not ~/Repositories/www,
       // the preview's), committing and pushing over SSH. Its API key for drafting comes from the chat service's .env.
       name: 'faulkner-web',
       cwd: '/Users/voyager/Repositories/faulkner/apps/web',
@@ -116,7 +116,7 @@ module.exports = {
       env: {
         PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
         PNPM_HOME: '/Users/voyager/Library/pnpm',
-        FAULKNER_REPO: '/Users/voyager/faulkner-blog',
+        FAULKNER_REPO: '/Users/voyager/Data/faulkner-blog',
       },
     },
     {
@@ -125,7 +125,7 @@ module.exports = {
       // from pm2's environment), shopping lists go to 🛒 Shopping in Things (via /opt/homebrew/bin/things, under this
       // node's automation grant), to-dos go to Today there, "Ask familiar …" goes to familiar on 4848 (token from ~/.familiar/token; familiar
       // pushes the answer), and the rest go to the Log via voyager-api on 5001. Unsigned, since it's tailnet only.
-      // Captures are kept in data/interactions.jsonl there.
+      // Captures are kept in ~/Data/stream-hook.
       name: 'stream-hook',
       cwd: '/Users/voyager/Repositories/stream-hook',
       script: '/Users/voyager/.nvm/versions/node/v24.13.0/bin/node',
@@ -164,6 +164,7 @@ module.exports = {
         // node 24 first (Homebrew's is 25). It also runs git and gh, to see what there is to pull.
         PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
         PORT: '5006',
+        DATA_DIR: '/Users/voyager/Data/bridge',
       },
     }
   ],

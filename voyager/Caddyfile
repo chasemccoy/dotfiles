@@ -58,7 +58,7 @@ archive.chsmc.tools {
 
 # iOS builds from ios-ship (scripts/skills/ios-ship): install pages, manifests and .ipa files.
 builds.chsmc.tools {
-	root * /Users/voyager/ios-builds/www
+	root * /Users/voyager/Data/ios-builds/www
 	@manifest path *.plist
 	header @manifest Content-Type "text/xml; charset=utf-8"
 	@ipa path *.ipa
