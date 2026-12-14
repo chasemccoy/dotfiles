@@ -51,7 +51,7 @@ concierge.chsmc.tools {
 }
 
 archive.chsmc.tools {
-	root * /Users/voyager/Archives
+	root * /Users/voyager/Data/amber-archives
 	file_server browse
 	import cloudflare
 }

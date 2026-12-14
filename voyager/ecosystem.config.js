@@ -82,6 +82,7 @@ module.exports = {
         PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/voyager/.local/bin',
         PNPM_HOME: '/Users/voyager/Library/pnpm',
         FAMILIAR_PORT: '4848',
+        AMBER_ARCHIVE_DIR: '/Users/voyager/Data/amber-archives',
       },
     },
     {
@@ -100,6 +101,7 @@ module.exports = {
         PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
         PNPM_HOME: '/Users/voyager/Library/pnpm',
         FAULKNER_CHAT_PORT: '4850',
+        AMBER_ARCHIVE_DIR: '/Users/voyager/Data/amber-archives',
       },
     },
     {
