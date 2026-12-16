@@ -55,3 +55,9 @@ cd ~/Documents && pm2 restart ecosystem.config.js --only <app>
 If you add, remove, or rename an app, follow with `pm2 save`. The `pm2.voyager` LaunchAgent restores from `~/.pm2/dump.pm2` via `pm2 resurrect` at login, so an unsaved change survives until the next reboot and then silently disappears.
 
 `pm2 list` is now an accurate health check — every entry including `caddy` should read `online`.
+
+## iOS simulators
+
+- "iPhone Duo", "iPhone 18 Pro", "Editor Duo", "Editor Phone" and "Faulkner Tests" are slimmed with `simslim`: about 0.8 GB of memory each instead of 2 to 2.7. Widgets, App Intents, push and universal links are left on. Siri, Spotlight, iCloud, contacts and StoreKit are off, and so is the photo picker except on the two Editor ones.
+- If something fails on one of them, try another simulator before calling it a bug. `simslim status <udid>` shows what's off, and `simslim off <udid>` undoes it.
+- Keep the iOS 27.0 runtime: the 27.1 one installed here only supports the iPhone Duo.
