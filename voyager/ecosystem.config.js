@@ -170,6 +170,14 @@ module.exports = {
         PORT: '5006',
         DATA_DIR: '/Users/voyager/Data/bridge',
       },
-    }
+    },
+    {
+      // Tabs: the browser tabs open on the MacBook, which it sends every minute into ~/Data/tabs (the tabs repo).
+      name: 'tabs',
+      cwd: '/Users/voyager/Repositories/tabs',
+      script: '/opt/homebrew/bin/node src/server.js',
+      interpreter: 'none',
+      env: { PORT: '5003' },
+    },
   ],
 }

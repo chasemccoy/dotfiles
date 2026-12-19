@@ -134,3 +134,11 @@ chsmc.tools {
 	reverse_proxy http://127.0.0.1:5006
 	import cloudflare
 }
+
+# Tabs: the browser tabs open on the MacBook (the tabs repo). Tailnet only.
+tabs.chsmc.tools {
+	@outside not remote_ip 100.64.0.0/10 fd7a:115c:a1e0::/48
+	respond @outside 403
+	reverse_proxy http://127.0.0.1:5003
+	import cloudflare
+}
