@@ -131,7 +131,11 @@ magpie.chsmc.tools {
 chsmc.tools {
 	@outside not remote_ip 100.64.0.0/10 fd7a:115c:a1e0::/48
 	respond @outside 403
-	reverse_proxy http://127.0.0.1:5006
+	reverse_proxy http://127.0.0.1:5006 {
+		# A page full of pictures opens more connections at once than macOS queues, and a restart takes a second.
+		# Trying again covers both. Without it, those get a 502.
+		lb_try_duration 5s
+	}
 	import cloudflare
 }
 
