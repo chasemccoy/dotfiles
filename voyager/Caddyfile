@@ -146,3 +146,11 @@ tabs.chsmc.tools {
 	reverse_proxy http://127.0.0.1:5003
 	import cloudflare
 }
+
+# Placemat: the sync server for the saved-places app (the placemat repo). Tailnet only, and it has no sign-in of its own.
+placemat.chsmc.tools {
+	@outside not remote_ip 100.64.0.0/10 fd7a:115c:a1e0::/48
+	respond @outside 403
+	reverse_proxy http://127.0.0.1:5007
+	import cloudflare
+}

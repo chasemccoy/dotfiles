@@ -179,5 +179,19 @@ module.exports = {
       interpreter: 'none',
       env: { PORT: '5003' },
     },
+    {
+      // Placemat: the server the iPhone app syncs saved places with (placemat repo, README there). Authored on voyager,
+      // so there is no pull step. Changes under src/ need a restart, which also runs any new migration.
+      name: 'placemat',
+      cwd: '/Users/voyager/Repositories/placemat',
+      script: 'pnpm start',
+      interpreter: 'none',
+      exp_backoff_restart_delay: 2000,
+      env: {
+        // node 24 first (Homebrew's is 25): type stripping.
+        PATH: '/Users/voyager/.nvm/versions/node/v24.13.0/bin:/Users/voyager/Library/pnpm:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin',
+        PORT: '5007',
+      },
+    },
   ],
 }
